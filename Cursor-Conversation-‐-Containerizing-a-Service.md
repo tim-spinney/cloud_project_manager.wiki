@@ -1,3 +1,7 @@
+# Note
+
+This one was more of a struggle (and I may have been distracted while doing some of these steps 🙂). A lot of the issues below were due to restrictions (locked down Windows machine for local development, lack of permissions for creating or assuming roles in the AWS account), so consider it more an example of how to use LLMs as troubleshooting assistants.
+
 # Docker file for projects_service
 _Exported on 2/12/2026 at 14:31:55 PST from Cursor (2.4.27)_
 
